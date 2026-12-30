@@ -1,19 +1,22 @@
-# AI Handwritten Grading System
+# AI Handwritten Assignment Grading System
 
-A project focused on the use of artificial intelligence to support the assessment of handwritten student work.
+A project concept for supporting the review of handwritten student assignments through document processing, handwriting recognition and assisted grading.
 
-## Overview
+## Repository Contents
 
-The repository contains the project implementation and example interface screenshots. The intended problem area is the processing and assessment of handwritten submissions.
+This repository currently contains interface screenshots only. It does not include the application source code, model files, dependency list or installation instructions.
 
-## Project Files
+The screenshots show lecturer and student views, including assignment management, submissions, grading feedback and notifications. They are visual references and do not establish that the application can be installed from this repository.
 
-Review the source files and screenshots in this repository for the current implementation, supported inputs and application workflow.
+## Work Required Before Portfolio Release
 
-## Project Status
-
-This README is intentionally limited to information that can be confirmed from the repository. Detailed model architecture, evaluation results and setup instructions should be added alongside verified implementation details.
+- Add the application source code.
+- Add a dependency file and installation instructions.
+- Document the handwriting recognition and grading workflow.
+- Include evaluation results with a clear test methodology.
+- Replace demonstration usernames and assignment records with anonymised data.
+- Document how administrator accounts are created without publishing default credentials.
 
 ## Repository
 
-[View source code](https://github.com/Tommy278710/AI-hand-written-grading-system)
+[View repository files](https://github.com/Tommy278710/AI-hand-written-grading-system)
